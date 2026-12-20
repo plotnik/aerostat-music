@@ -74,6 +74,7 @@
 				<include name="**/*.jpg"/>
 				<include name="**/*.png"/>
 				<include name="**/*.gif"/>
+				<include name="**/*.webp"/>
 
 				<include name="cowon.html"/>
 				               
